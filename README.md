@@ -1,5 +1,7 @@
 # NC Water Table & Reservoir Tracker
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=north-carolina-groundwater)
+
 **Live at:** https://nicksr1219.github.io/nc-water-tracker/ — data refreshes
 automatically every 4 hours via GitHub Actions (see `.github/workflows/refresh-and-deploy.yml`).
 No need to run anything locally just to view the map; the instructions below
